@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow – Smart Task Management System",
+  "description": "Full-stack task management platform with secure authentication, interactive productivity dashboard, searchable task views, and drag-and-drop Kanban board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
